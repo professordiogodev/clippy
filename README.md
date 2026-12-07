@@ -6,6 +6,8 @@ A small URL shortening service: the application you build DevOps infrastructure 
 
 It is deliberately simple to read and complete enough to operate. It has everything a DevOps engineer expects from a service: health and readiness endpoints, Prometheus metrics, structured logs, configuration from environment variables, optional PostgreSQL and Redis, tests, and a CI pipeline. What it does not have is a Dockerfile, Terraform, Ansible or Kubernetes manifests. Those are your job.
 
+For the weeks that need something ready to pull (Kubernetes and Azure examples), an image is published as `ghcr.io/professordiogodev/clippy` with the tags `v1.0.0`, `v1.1.0` and `latest`.
+
 ## Requirements
 
 | You need | Why | Check it |
